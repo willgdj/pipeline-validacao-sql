@@ -1,4 +1,4 @@
--- 1. Resumo geral por tipo de movimentacao
+-- consulta: resumo_tipo
 SELECT
     tipo,
     COUNT(*) AS qtd_movimentos,
@@ -6,7 +6,7 @@ SELECT
 FROM registros_validos
 GROUP BY tipo;
 
--- 2. Gastos por categoria (apenas saidas), do maior para o menor
+-- consulta: gastos_categoria
 SELECT
     categoria,
     COUNT(*) AS qtd_itens,
@@ -16,7 +16,7 @@ WHERE tipo = 'saida'
 GROUP BY categoria
 ORDER BY total_gasto DESC;
 
--- 3. Motivos mais frequentes de rejeicao nos logs
+-- consulta: motivos_rejeicao
 SELECT
     motivo_rejeicao,
     COUNT(*) AS ocorrencias

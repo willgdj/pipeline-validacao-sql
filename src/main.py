@@ -1,11 +1,13 @@
 import csv
 from pathlib import Path
+
 from src.database import (
     conectar_banco,
     criar_tabelas,
     salvar_registro_rejeitado,
     salvar_registro_valido,
 )
+from src.relatorio import gerar_relatorio
 from src.validator import validar_movimento
 
 
@@ -47,6 +49,12 @@ def executar_pipeline(caminho_csv: str = "data/movimentacoes.csv") -> None:
             f"- {item['tipo'].upper()}: {item['quantidade']} registro(s) | "
             f"Total acumulado: R$ {item['total']:.2f}"
         )
+
+    gerar_relatorio(
+        conexao=conexao,
+        caminho_sql=Path("sql/consultas_analise.sql"),
+        caminho_csv_saida=Path("data/relatorio_analise.csv"),
+    )
 
     conexao.close()
 

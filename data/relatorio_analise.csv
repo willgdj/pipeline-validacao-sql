@@ -1,0 +1,8 @@
+secao,chave,quantidade,valor_ou_percentual
+resumo_geral,taxa_rejeicao_percentual,6,42.86
+gastos_categoria,alimentacao,2,491.60
+gastos_categoria,transporte,2,104.00
+gastos_categoria,lazer,2,80.00
+motivos_rejeicao,Valor deve ser maior que zero: -15.0,2,
+motivos_rejeicao,Data invalida ou fora do padrao AAAA-MM-DD: '2026-99-01',2,
+motivos_rejeicao,Categoria nao permitida: 'categoria_desconhecida',2,
