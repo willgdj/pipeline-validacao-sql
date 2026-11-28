@@ -1,0 +1,8 @@
+data_movimento,categoria,descricao,valor,tipo
+2026-11-05,renda,Salario,3200.00,entrada
+2026-11-07,alimentacao,Supermercado,"245,80",saida
+2026-11-10,transporte,Onibus,52.00,saida
+2026-11-12,lazer,Filme,40.00,saida
+2026-99-01,alimentacao,Data invalida,35.00,saida
+2026-11-15,categoria_desconhecida,Erro categoria,20.00,saida
+2026-11-18,moradia,Valor negativo,-15.00,saida
